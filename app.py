@@ -6,7 +6,7 @@ import folium
 from streamlit_folium import st_folium
 from scipy.signal import butter, sosfiltfilt, find_peaks, periodogram
 
-URL = "streamlit run https://raw.githubusercontent.com/jummijammi/Soveltavan-matematiikan-ja-fysiikan-projekti/main/app.py"
+URL = "https://raw.githubusercontent.com/jummijammi/Soveltavan-matematiikan-ja-fysiikan-projekti/main/app.py"
 a = pd.read_csv("https://raw.githubusercontent.com/jummijammi/Soveltavan-matematiikan-ja-fysiikan-projekti/main/data/Linear%20Acceleration.csv")
 gps = pd.read_csv("https://raw.githubusercontent.com/jummijammi/Soveltavan-matematiikan-ja-fysiikan-projekti/main/data/Location.csv")
 
