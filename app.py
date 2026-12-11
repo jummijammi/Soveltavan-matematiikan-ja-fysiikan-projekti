@@ -7,7 +7,7 @@ from streamlit_folium import st_folium
 from scipy.signal import butter, sosfiltfilt, find_peaks, periodogram
 
 
-a = pd.read_csv("https://raw.githubusercontent.com/jummijammi/Soveltavan-matematiikan-ja-fysiikan-projekti/main/data/Linear%20Acceleration.csv")
+a = pd.read_csv("https://raw.githubusercontent.com/jummijammi/Soveltavan-matematiikan-ja-fysiikan-projekti/refs/heads/main/data/Linear%20Acceleration.csv")
 gps = pd.read_csv("https://raw.githubusercontent.com/jummijammi/Soveltavan-matematiikan-ja-fysiikan-projekti/refs/heads/main/data/Location.csv")
 
 # Poistetaan mittauksen enimmäiset 30s ja käytetään yhteistä aikaväliä.
